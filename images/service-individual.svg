@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Calm armchair and teacup representing individual counselling">
+  <rect width="600" height="400" fill="#fbf2ea" />
+  <circle cx="465" cy="96" r="54" fill="#f3dfd0" />
+  <path d="M90 340 H510" stroke="#e2cab9" stroke-width="1.8" stroke-linecap="round" />
+  <rect x="172" y="160" width="156" height="114" rx="22" fill="#f4e4d8" stroke="#331f16" stroke-width="2" />
+  <rect x="152" y="216" width="196" height="70" rx="18" fill="#cf6c4c" stroke="#331f16" stroke-width="2" />
+  <rect x="152" y="200" width="36" height="86" rx="14" fill="#d99175" stroke="#331f16" stroke-width="2" />
+  <rect x="312" y="200" width="36" height="86" rx="14" fill="#d99175" stroke="#331f16" stroke-width="2" />
+  <line x1="176" y1="286" x2="170" y2="338" stroke="#331f16" stroke-width="3" stroke-linecap="round" />
+  <line x1="324" y1="286" x2="330" y2="338" stroke="#331f16" stroke-width="3" stroke-linecap="round" />
+  <rect x="210" y="194" width="80" height="44" rx="12" fill="#fffaf6" stroke="#331f16" stroke-width="1.8" />
+  <ellipse cx="425" cy="252" rx="46" ry="9" fill="#fffaf6" stroke="#331f16" stroke-width="2" />
+  <line x1="425" y1="261" x2="425" y2="338" stroke="#331f16" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="399" y1="338" x2="451" y2="338" stroke="#331f16" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M407 224 H443 V240 C443 247 436 250 425 250 C414 250 407 247 407 240 Z" fill="#8fa996" stroke="#331f16" stroke-width="1.9" />
+  <path d="M443 229 C451 229 451 241 443 241" fill="none" stroke="#331f16" stroke-width="1.9" />
+  <path d="M418 214 C416 206 423 203 421 195" fill="none" stroke="#8a6d5e" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M432 214 C430 206 437 203 435 195" fill="none" stroke="#8a6d5e" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M116 338 C116 280 121 245 129 215" fill="none" stroke="#331f16" stroke-width="1.8" stroke-linecap="round" />
+  <ellipse cx="107" cy="255" rx="18" ry="8" transform="rotate(-24 107 255)" fill="#8fa996" stroke="#331f16" stroke-width="1.7" />
+  <ellipse cx="137" cy="235" rx="16" ry="7.5" transform="rotate(22 137 235)" fill="#6f8f7b" stroke="#331f16" stroke-width="1.7" />
+</svg>

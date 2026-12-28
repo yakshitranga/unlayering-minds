@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Gentle candle and drifting leaves representing grief and life transitions">
+  <rect width="600" height="400" fill="#fbf3ec" />
+  <circle cx="300" cy="148" r="80" fill="#f4dac7" opacity="0.72" />
+  <circle cx="300" cy="148" r="44" fill="#fffaf6" />
+  <rect x="272" y="185" width="56" height="145" rx="6" fill="#fffaf6" stroke="#331f16" stroke-width="1.9" />
+  <path d="M272 204 Q288 214 300 204 T328 204" fill="none" stroke="#f0d3be" stroke-width="2.4" />
+  <line x1="300" y1="185" x2="300" y2="167" stroke="#331f16" stroke-width="1.9" />
+  <path d="M300 128 C313 146 313 166 300 166 C287 166 287 146 300 128 Z" fill="#cf6c4c" stroke="#331f16" stroke-width="1.7" />
+  <ellipse cx="185" cy="175" rx="16" ry="7.5" transform="rotate(-22 185 175)" fill="#8fa996" stroke="#331f16" stroke-width="1.7" />
+  <ellipse cx="420" cy="210" rx="16" ry="7.5" transform="rotate(28 420 210)" fill="#6f8f7b" opacity="0.82" stroke="#331f16" stroke-width="1.7" />
+  <ellipse cx="150" cy="255" rx="14" ry="6.5" transform="rotate(14 150 255)" fill="#e8b8a0" stroke="#331f16" stroke-width="1.7" />
+  <line x1="170" y1="330" x2="430" y2="330" stroke="#331f16" stroke-width="1.9" stroke-linecap="round" />
+</svg>

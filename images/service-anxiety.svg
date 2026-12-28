@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Calm layered waves and sunlight representing stress and anxiety support">
+  <rect width="600" height="400" fill="#f7eee6" />
+  <circle cx="300" cy="145" r="72" fill="#f4d8c3" />
+  <circle cx="300" cy="145" r="46" fill="#fffaf6" stroke="#331f16" stroke-width="1.6" />
+  <circle cx="300" cy="145" r="104" fill="none" stroke="#cf6c4c" stroke-width="1.4" stroke-dasharray="5 8" opacity="0.55" />
+  <circle cx="300" cy="145" r="136" fill="none" stroke="#8a6d5e" stroke-width="1.2" opacity="0.28" />
+  <path d="M0 255 Q150 220 300 255 T600 255 V400 H0 Z" fill="#efe2d7" />
+  <path d="M0 292 Q150 262 300 292 T600 292 V400 H0 Z" fill="#d9c6b7" opacity="0.7" />
+  <path d="M0 330 Q150 306 300 330 T600 330 V400 H0 Z" fill="#8fa996" opacity="0.45" />
+  <path d="M120 190 C155 150, 175 210, 210 175 C245 140, 270 190, 300 190 C350 190, 415 190, 480 190" fill="none" stroke="#331f16" stroke-width="2" stroke-linecap="round" />
+</svg>

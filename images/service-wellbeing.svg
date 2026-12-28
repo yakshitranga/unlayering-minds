@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Sprouting botanical leaves representing emotional wellbeing">
+  <rect width="600" height="400" fill="#fbf3ec" />
+  <circle cx="300" cy="200" r="126" fill="#eaf0ea" />
+  <path d="M252 225 C242 275 247 322 269 334 H331 C353 322 358 275 348 225 C340 208 325 198 321 184 H279 C275 198 260 208 252 225 Z" fill="#cf6c4c" stroke="#331f16" stroke-width="2" />
+  <ellipse cx="300" cy="184" rx="21" ry="5.5" fill="#331f16" />
+  <path d="M300 184 C300 140 285 105 262 72" fill="none" stroke="#331f16" stroke-width="2" stroke-linecap="round" />
+  <path d="M300 184 C308 135 326 100 352 78" fill="none" stroke="#331f16" stroke-width="2" stroke-linecap="round" />
+  <path d="M300 184 C298 145 302 108 302 62" fill="none" stroke="#331f16" stroke-width="1.8" stroke-linecap="round" />
+  <ellipse cx="248" cy="96" rx="23" ry="11" transform="rotate(-35 248 96)" fill="#8fa996" stroke="#331f16" stroke-width="1.8" />
+  <ellipse cx="355" cy="102" rx="23" ry="11" transform="rotate(32 355 102)" fill="#8fa996" stroke="#331f16" stroke-width="1.8" />
+  <ellipse cx="302" cy="70" rx="13" ry="25" fill="#e6b097" stroke="#331f16" stroke-width="1.8" />
+  <ellipse cx="268" cy="138" rx="18" ry="9.5" transform="rotate(-20 268 138)" fill="#fffaf6" stroke="#331f16" stroke-width="1.8" />
+  <ellipse cx="332" cy="144" rx="18" ry="9.5" transform="rotate(20 332 144)" fill="#6f8f7b" stroke="#331f16" stroke-width="1.8" />
+  <line x1="150" y1="334" x2="450" y2="334" stroke="#e2cab9" stroke-width="1.8" stroke-linecap="round" />
+</svg>

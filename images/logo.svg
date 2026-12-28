@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Unlayering Minds Logo">
+  <rect x="2" y="2" width="76" height="76" rx="22" fill="#cf6c4c" />
+  <rect x="8" y="8" width="64" height="64" rx="17" fill="none" stroke="#fff7f0" stroke-width="1.25" stroke-opacity="0.45" />
+  <path
+    d="M40 19C44.2 27.2 46 34.8 46 42C46 48 43.3 52.3 40 54.8C36.7 52.3 34 48 34 42C34 34.8 35.8 27.2 40 19Z"
+    fill="#fffaf6"
+  />
+  <path
+    d="M23.5 31C30.3 32.3 35.4 37.5 37.6 44.8C38.4 47.4 38.5 50.3 37.6 53.3C30.9 51.6 25.6 46.2 23.9 39.1C23.2 36.4 23.1 33.6 23.5 31Z"
+    fill="#f7e2d4"
+    fill-opacity="0.92"
+  />
+  <path
+    d="M56.5 31C49.7 32.3 44.6 37.5 42.4 44.8C41.6 47.4 41.5 50.3 42.4 53.3C49.1 51.6 54.4 46.2 56.1 39.1C56.8 36.4 56.9 33.6 56.5 31Z"
+    fill="#f7e2d4"
+    fill-opacity="0.92"
+  />
+  <path
+    d="M25 57.2C29.8 60.4 34.9 61.8 40 61.8C45.1 61.8 50.2 60.4 55 57.2"
+    fill="none"
+    stroke="#fff7f0"
+    stroke-width="1.9"
+    stroke-linecap="round"
+  />
+</svg>

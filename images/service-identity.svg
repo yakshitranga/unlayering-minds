@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Layered archways representing self-worth, unlayering, and personal identity">
+  <rect width="600" height="400" fill="#f7eee6" />
+  <path d="M165 340 V190 A135 135 0 0 1 435 190 V340 Z" fill="#fffaf6" stroke="#331f16" stroke-width="1.9" />
+  <path d="M205 340 V200 A95 95 0 0 1 395 200 V340 Z" fill="#f2d6c3" stroke="#331f16" stroke-width="1.9" />
+  <path d="M245 340 V210 A55 55 0 0 1 355 210 V340 Z" fill="#cf6c4c" stroke="#331f16" stroke-width="1.9" />
+  <circle cx="300" cy="225" r="22" fill="#fffaf6" stroke="#331f16" stroke-width="1.6" />
+  <line x1="120" y1="340" x2="480" y2="340" stroke="#331f16" stroke-width="1.9" stroke-linecap="round" />
+</svg>
