@@ -579,7 +579,7 @@ main {
 
 .hero-section {
   background: transparent;
-  padding: 44px 0;
+  padding: 28px 0 24px;
   flex: 1;
   display: flex;
   align-items: center;
@@ -664,6 +664,7 @@ main {
   border-top: 1px solid var(--clr-border-divider);
   border-bottom: 1px solid var(--clr-border-divider);
   padding: 0;
+  margin-bottom: clamp(20px, 4.5vh, 48px);
   flex-shrink: 0;
 }
 
@@ -2503,6 +2504,10 @@ main {
 
   .hero-section {
     padding: 36px 0 32px;
+  }
+
+  .practice-ribbon {
+    margin-bottom: 0;
   }
 
   .practice-ribbon-inner {
